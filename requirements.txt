@@ -1,0 +1,7 @@
+ultralytics>=8.3.0
+opencv-python>=4.9
+streamlit>=1.40
+pandas>=2.2
+imageio-ffmpeg>=0.5
+matplotlib>=3.8
+beat_this @ https://github.com/CPJKU/beat_this/archive/main.zip  # finds count 1 in the music
